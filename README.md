@@ -1,2 +1,3 @@
-# mynalingua
-MynaLingua - Webseite für Eltern
+# MynaLingua
+
+Webseite für Eltern: https://mynalingua.com (GitHub Pages).
