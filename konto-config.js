@@ -1,4 +1,4 @@
-/* MynaLingua Webseite – öffentliche Kennungen, erzeugt automatisch */
+/* MynaLingua Webseite – öffentliche Kennungen, erzeugt beim Release */
 window.MYNA_WEB={
  "firebase": {
   "apiKey": "AIzaSyDIn9bONT-ftX39p7ZXoEmB5lqb188agvU",
